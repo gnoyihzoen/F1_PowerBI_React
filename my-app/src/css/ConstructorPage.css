@@ -1,0 +1,117 @@
+/* ===== Constructor Page Styling ===== */
+.constructor-page {
+  min-height: 100vh;
+  padding: 2rem;
+  background-color: #0d0d0d;
+  color: #ffffff;
+  font-family: "Poppins", "Segoe UI", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ===== Title ===== */
+.constructor-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #e10600; /* F1 red */
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+/* ===== Search Bar ===== */
+.constructor-search {
+  width: 80%;
+  max-width: 400px;
+  padding: 0.8rem 1rem;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+  background-color: #1c1c1c;
+  color: #fff;
+  font-size: 1rem;
+  margin-bottom: 2.5rem;
+  box-shadow: 0 0 10px rgba(225, 6, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.constructor-search:focus {
+  background-color: #292929;
+  box-shadow: 0 0 12px rgba(225, 6, 0, 0.4);
+}
+
+/* ===== Constructor Grid ===== */
+.constructor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem;
+  width: 100%;
+  max-width: 1200px;
+  justify-items: center;
+}
+
+/* ===== Constructor Card ===== */
+.constructor-card {
+  background-color: #1a1a1a;
+  border-radius: 12px;
+  padding: 1.5rem;
+  width: 100%;
+  max-width: 320px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.05);
+}
+
+.constructor-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 20px rgba(225, 6, 0, 0.4);
+}
+
+/* ===== Constructor Image ===== */
+.constructor-card img {
+  width: 100%;
+  height: 200px; /* consistent height for all */
+  object-fit: contain; /* keeps full logo or car visible */
+  background-color: #0d0d0d; /* background behind transparent images */
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  padding: 0.5rem; /* adds breathing space for logos */
+  box-sizing: border-box;
+}
+
+/* ===== Name and Details ===== */
+.constructor-card h2 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+}
+
+.constructor-country {
+  font-size: 0.95rem;
+  color: #bfbfbf;
+  margin-bottom: 1rem;
+}
+
+.constructor-bio {
+  font-size: 0.9rem;
+  color: #d9d9d9;
+  line-height: 1.4;
+}
+
+/* ===== Responsive Adjustments ===== */
+@media (max-width: 768px) {
+  .constructor-title {
+    font-size: 2rem;
+  }
+
+  .constructor-search {
+    width: 90%;
+  }
+
+  .constructor-card {
+    max-width: 90%;
+  }
+}
