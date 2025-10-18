@@ -1,0 +1,2 @@
+F1 Power BI React
+An interactive web application built with React that visualizes Formula 1 statistics and insights using an embedded Power BI dashboard. It includes pages for drivers, constructors, and F1 history, celebrating 75 years of racing excellence.

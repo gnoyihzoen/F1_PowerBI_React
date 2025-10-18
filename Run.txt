@@ -1,0 +1,19 @@
+To Create a New Project:
+npx create-react-app my-app
+npm create vite@latest my-app -- --template react
+
+npm start
+Starts the development server.
+
+npm run build
+(Creates an optimized, minified version of your app for deployment)
+Bundles the app into static files for production.
+
+npm test
+(Starts the testing environment where you can run automated tests)
+Starts the test runner.
+
+npm run eject
+(Beginners and most developers don’t need to eject.)
+Removes this tool and copies build dependencies, configuration files 
+and scripts into the app directory. If you do this, you can’t go back!
